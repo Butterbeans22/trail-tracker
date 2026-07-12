@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="168" y1="132" x2="856" y2="908" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101914"/>
+      <stop offset="1" stop-color="#243428"/>
+    </linearGradient>
+    <linearGradient id="heart" x1="286" y1="292" x2="738" y2="744" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F66A6A"/>
+      <stop offset="1" stop-color="#C91E2E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" rx="224" fill="url(#bg)"/>
+
+  <g transform="translate(512 512) scale(1.25) translate(-512 -512)">
+    <path d="M512 734C470 696 432 662 394 628C320 562 256 500 256 412C256 328 320 268 404 268C456 268 496 292 512 334C528 292 568 268 620 268C704 268 768 328 768 412C768 500 704 562 630 628C592 662 554 696 512 734Z" stroke="url(#heart)" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="504" cy="412" r="30" fill="#F3EBD8"/>
+    <line x1="508" y1="442" x2="520" y2="544" stroke="#F3EBD8" stroke-width="24" stroke-linecap="round"/>
+    <polyline points="514,474 462,512" stroke="#F3EBD8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <polyline points="514,474 562,510" stroke="#F3EBD8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <polyline points="520,544 492,596 458,576" stroke="#F3EBD8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <polyline points="520,544 556,596 585,634" stroke="#F3EBD8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
